@@ -1,0 +1,1506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vandana Thakur | Executive Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@1,600;1,700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+      overflow-x: hidden;
+    }
+
+    img, video {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1180px, 92%);
+      margin: auto;
+    }
+
+    section {
+      padding: 50px 0;
+    }
+
+    .section-heading {
+      margin-bottom: 32px;
+    }
+
+    .section-heading span {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #1d4ed8;
+      font-weight: 700;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+
+    .section-heading h2 {
+      font-size: 2.6rem;
+      line-height: 1.1;
+      margin-bottom: 14px;
+      color: #1e293b;
+      letter-spacing: -1px;
+    }
+
+    .section-heading p {
+      font-size: 1.05rem;
+      color: #475569;
+      max-width: 760px;
+      line-height: 1.8;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      backdrop-filter: blur(12px);
+      background: rgba(248, 250, 252, 0.85);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    }
+
+    nav {
+      height: 70px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #1e293b;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      font-size: 0.92rem;
+      color: #475569;
+      transition: 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: #1d4ed8;
+    }
+
+    .hero {
+      padding: 60px 0 40px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 50px;
+      align-items: start;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: #ffffff;
+      border: 1px solid rgba(29, 78, 216, 0.15);
+      margin-bottom: 20px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #1d4ed8;
+      box-shadow: 0 4px 20px rgba(29, 78, 216, 0.03);
+    }
+
+    .hero h1 {
+      font-size: 4rem;
+      line-height: 1.05;
+      letter-spacing: -2px;
+      margin-bottom: 20px;
+      color: #1e293b;
+    }
+
+    .hero p {
+      font-size: 1.08rem;
+      line-height: 1.85;
+      color: #475569;
+      max-width: 680px;
+      margin-bottom: 30px;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 14px 26px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: 0.2s ease;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .btn-primary {
+      background: #1d4ed8;
+      color: white;
+      box-shadow: 0 10px 30px rgba(29, 78, 216, 0.2);
+    }
+
+    .btn-primary:hover {
+      background: #1e40af;
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: white;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      color: #1e293b;
+    }
+
+    .btn-secondary:hover {
+      background: #f1f5f9;
+    }
+
+    .hero-image-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .hero-image {
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.08);
+      border: 6px solid #ffffff;
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: auto;
+    }
+
+    .comment-box {
+      background: #ffffff;
+      padding: 24px;
+      border-radius: 20px;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.03);
+      border: 1px solid rgba(0, 0, 0, 0.04);
+    }
+
+    .comment-box h4 {
+      margin-bottom: 6px;
+      font-size: 1rem;
+      color: #1e293b;
+      font-weight: 700;
+    }
+
+    .comment-box p {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-bottom: 12px;
+      color: #334155;
+    }
+
+    .signature {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 1.2rem;
+      color: #1d4ed8;
+      font-weight: 600;
+      display: block;
+      text-align: right;
+    }
+
+    .signature span {
+      font-family: 'Inter', sans-serif;
+      font-style: normal;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #64748b;
+      display: block;
+    }
+
+    /* Graphic Moving Ticker Section */
+    .ticker-section {
+      background: #0f172a;
+      padding: 24px 0;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    .ticker-motion {
+      display: inline-flex;
+      animation: marquee 20s linear infinite;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .ticker-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 1.1rem;
+      letter-spacing: -0.5px;
+      opacity: 0.85;
+    }
+
+    .ticker-logo svg {
+      fill: #1d4ed8;
+      width: 20px;
+      height: 20px;
+    }
+
+    @keyframes marquee {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(-50%, 0, 0); }
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: 10px;
+    }
+
+    .stat-card {
+      background: white;
+      padding: 24px 20px;
+      border-radius: 20px;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.02);
+    }
+
+    .stat-card h3 {
+      font-size: 2.2rem;
+      margin-bottom: 8px;
+      color: #1e293b;
+      letter-spacing: -1px;
+    }
+
+    .stat-card p {
+      color: #475569;
+      line-height: 1.6;
+      font-size: 0.9rem;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 50px;
+      align-items: start;
+    }
+
+    .interactive-media-box {
+      background: white;
+      border-radius: 24px;
+      padding: 28px;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.03);
+      margin-bottom: 20px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media(min-width: 768px) {
+      .interactive-media-box {
+        grid-template-columns: 1.2fr 0.8fr;
+      }
+    }
+
+    .media-content h3 {
+      margin-bottom: 12px;
+      font-size: 1.35rem;
+      color: #1e293b;
+    }
+
+    .media-content p {
+      color: #475569;
+      line-height: 1.7;
+      font-size: 0.98rem;
+    }
+
+    .media-visual-container {
+      border-radius: 16px;
+      overflow: hidden;
+      background: #0f172a;
+      position: relative;
+      aspect-ratio: 4 / 3;
+      box-shadow: inset 0 0 20px rgba(0,0,0,0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Embedded high-end dynamic vector simulation loops to eliminate negative vibes */
+    .growth-loop-ui {
+      width: 80%;
+      height: 60%;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .ui-bar {
+      height: 12px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 6px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .ui-bar::after {
+      content: '';
+      position: absolute;
+      left: 0; top: 0; bottom: 0;
+      width: 75%;
+      background: linear-gradient(90deg, #1d4ed8, #60a5fa);
+      border-radius: 6px;
+      animation: progressSim 3s infinite ease-in-out;
+    }
+
+    @keyframes progressSim {
+      0% { width: 10%; }
+      50% { width: 85%; }
+      100% { width: 10%; }
+    }
+
+    .snapshot-card {
+      background: #0f172a;
+      color: white;
+      border-radius: 28px;
+      padding: 32px;
+      position: sticky;
+      top: 100px;
+    }
+
+    .snapshot-card h3 {
+      font-size: 1.6rem;
+      margin-bottom: 20px;
+    }
+
+    .chart {
+      width: 180px;
+      height: 180px;
+      margin: 0 auto 24px;
+      border-radius: 50%;
+      background: conic-gradient(#1d4ed8 0% 38%, #f59e0b 38% 72%, #3b82f6 72% 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .chart-inner {
+      width: 115px;
+      height: 115px;
+      border-radius: 50%;
+      background: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 14px;
+      font-size: 0.85rem;
+      line-height: 1.4;
+      font-weight: 600;
+    }
+
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 0.9rem;
+    }
+
+    .experience-grid {
+      display: grid;
+      gap: 20px;
+    }
+
+    .experience-card {
+      background: white;
+      padding: 32px;
+      border-radius: 24px;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.02);
+    }
+
+    .experience-card small {
+      display: inline-block;
+      margin-bottom: 10px;
+      color: #1d4ed8;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+    }
+
+    .experience-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+      color: #1e293b;
+    }
+
+    .experience-card p {
+      color: #475569;
+      line-height: 1.7;
+      font-size: 0.98rem;
+    }
+
+    .experience-actions {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+    }
+
+    .projects-grid {
+      display: grid;
+      gap: 20px;
+    }
+
+    .project-card {
+      background: white;
+      border-radius: 24px;
+      padding: 32px;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.02);
+      transition: transform 0.2s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-2px);
+    }
+
+    .project-card small {
+      color: #1d4ed8;
+      text-transform: uppercase;
+      font-weight: 700;
+      letter-spacing: 1px;
+      font-size: 0.8rem;
+    }
+
+    .project-card h3 {
+      margin: 12px 0 14px;
+      font-size: 1.5rem;
+      color: #1e293b;
+    }
+
+    .project-card p {
+      line-height: 1.7;
+      color: #475569;
+      margin-bottom: 14px;
+      font-size: 0.98rem;
+    }
+
+    .project-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: #1e293b;
+      font-weight: 700;
+      font-size: 0.92rem;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .skill-card {
+      background: white;
+      border-radius: 16px;
+      padding: 24px;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.02);
+    }
+
+    .skill-card h4 {
+      margin-bottom: 12px;
+      color: #1e293b;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .skill-card ul {
+      list-style: none;
+    }
+
+    .skill-card li {
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+      color: #475569;
+      font-size: 0.9rem;
+    }
+
+    /* ── Value Proposition Cards ───────────────────────── */
+    .vp-card { align-items: center; }
+
+    .vp-card h3 { font-size: 1.15rem; margin-bottom: 10px; color: #1e293b; }
+    .vp-metrics-col {
+      display: flex; flex-direction: column; gap: 12px;
+      background: #f8fafc; border-radius: 16px; padding: 18px 20px;
+      border: 1px solid rgba(0,0,0,0.05); min-width: 130px;
+    }
+    .vp-metric-val { font-size: 1.55rem; font-weight: 800; color: #1d4ed8; line-height: 1; }
+    .vp-metric-lbl { font-size: 0.72rem; color: #64748b; text-transform: uppercase; letter-spacing: 0.8px; margin-top: 2px; }
+    .vp-pillars-col {
+      display: flex; flex-direction: column; gap: 10px;
+      background: #f8fafc; border-radius: 16px; padding: 18px 20px;
+      border: 1px solid rgba(0,0,0,0.05); min-width: 180px;
+    }
+    .vp-pillar { display: flex; align-items: center; gap: 9px; font-size: 0.85rem; color: #334155; font-weight: 500; }
+    .pill-dot { width: 7px; height: 7px; border-radius: 50%; background: #1d4ed8; flex-shrink: 0; }
+
+    /* ── Expertise Snapshot — Flashcard ───────────────── */
+    .snap-flashcard-area {
+      perspective: 1000px;
+      margin-bottom: 20px;
+      height: 148px;
+    }
+
+    .snap-card {
+      width: 100%;
+      height: 148px;
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 0.55s cubic-bezier(0.4,0.2,0.2,1);
+      cursor: pointer;
+    }
+
+    .snap-card.flipped { transform: rotateY(180deg); }
+
+    .snap-face {
+      position: absolute;
+      inset: 0;
+      border-radius: 16px;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 20px 22px;
+    }
+
+    .snap-front {
+      background: linear-gradient(135deg, rgba(29,78,216,0.18), rgba(96,165,250,0.1));
+      border: 1px solid rgba(255,255,255,0.12);
+    }
+
+    .snap-back {
+      background: linear-gradient(135deg, rgba(96,165,250,0.15), rgba(167,139,250,0.12));
+      border: 1px solid rgba(255,255,255,0.12);
+      transform: rotateY(180deg);
+    }
+
+    .snap-skill-name {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 12px;
+      letter-spacing: -0.2px;
+    }
+
+    .snap-track {
+      height: 10px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 5px;
+      overflow: hidden;
+      margin-bottom: 8px;
+    }
+
+    .snap-fill {
+      height: 100%;
+      border-radius: 5px;
+      width: 0%;
+      transition: width 0.9s cubic-bezier(0.22,1,0.36,1);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.25), 0 3px 8px rgba(0,0,0,0.3);
+    }
+
+    .snap-pct-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.72rem;
+      color: rgba(255,255,255,0.55);
+    }
+
+    .snap-pct-val { color: #fff; font-weight: 700; font-size: 0.8rem; }
+
+    .snap-back-title {
+      font-size: 0.65rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.5);
+      margin-bottom: 8px;
+    }
+
+    .snap-back-body {
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.85);
+      line-height: 1.55;
+    }
+
+    .snap-hint {
+      font-size: 0.62rem;
+      text-align: center;
+      color: rgba(255,255,255,0.3);
+      margin-bottom: 14px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .snap-dots {
+      display: flex;
+      justify-content: center;
+      gap: 7px;
+      margin-bottom: 18px;
+    }
+
+    .snap-dot {
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.18);
+      cursor: pointer;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .snap-dot.active {
+      background: #60a5fa;
+      transform: scale(1.25);
+    }
+
+    .snap-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+
+    .snap-nav-btn {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.1);
+      color: rgba(255,255,255,0.7);
+      border-radius: 8px;
+      padding: 5px 12px;
+      font-size: 0.72rem;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+      font-family: inherit;
+    }
+
+    .snap-nav-btn:hover {
+      background: rgba(255,255,255,0.15);
+      color: #fff;
+    }
+
+    .snap-counter {
+      font-size: 0.68rem;
+      color: rgba(255,255,255,0.4);
+      font-family: monospace;
+    }
+
+    /* ── Endorsements Showcase Grid ────────────────────── */
+    #feedback { background: #f8fafc; }
+
+    .feedback-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .feedback-card {
+      background: white;
+      border-radius: 24px;
+      padding: 30px 28px 24px;
+      border: 1px solid rgba(0, 0, 0, 0.05);
+      box-shadow: 0 4px 24px rgba(0,0,0,0.04);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .feedback-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, #1d4ed8, #60a5fa);
+      border-radius: 24px 24px 0 0;
+    }
+
+    .feedback-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 40px rgba(29,78,216,0.09);
+    }
+
+    .feedback-open-quote {
+      font-size: 3.5rem;
+      line-height: 0.6;
+      color: #dbeafe;
+      font-family: Georgia, serif;
+      margin-bottom: 14px;
+      display: block;
+    }
+
+    .feedback-quote {
+      font-size: 0.93rem;
+      line-height: 1.78;
+      color: #334155;
+      margin-bottom: 22px;
+      flex: 1;
+      font-style: italic;
+    }
+
+    .feedback-user {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      border-top: 1px solid #f1f5f9;
+      padding-top: 16px;
+    }
+
+    .feedback-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 0.82rem;
+      flex-shrink: 0;
+      letter-spacing: 0.5px;
+    }
+
+    /* colour variants for avatars */
+    .av-blue  { background: #dbeafe; color: #1d4ed8; }
+    .av-amber { background: #fef3c7; color: #b45309; }
+    .av-green { background: #d1fae5; color: #065f46; }
+    .av-rose  { background: #fce7f3; color: #9d174d; }
+    .av-violet{ background: #ede9fe; color: #5b21b6; }
+    .av-slate { background: #f1f5f9; color: #334155; }
+
+    .feedback-info h4 {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #1e293b;
+      margin-bottom: 2px;
+    }
+
+    .feedback-company {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #1d4ed8;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 1px;
+    }
+
+    .feedback-role {
+      font-size: 0.77rem;
+      color: #64748b;
+    }
+
+    footer {
+      padding: 70px 0;
+      border-top: 1px solid rgba(0, 0, 0, 0.05);
+      text-align: center;
+      background: #ffffff;
+    }
+
+    footer h2 {
+      font-size: 3rem;
+      margin-bottom: 14px;
+      color: #1e293b;
+      letter-spacing: -1.5px;
+    }
+
+    footer p {
+      color: #334155;
+      max-width: 700px;
+      margin: 0 auto 30px;
+      line-height: 1.8;
+      font-size: 1.1rem;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .footer-links a {
+      padding: 14px 24px;
+      background: #f8fafc;
+      border-radius: 999px;
+      border: 1px solid rgba(0, 0, 0, 0.05);
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: #1e293b;
+      transition: 0.2s;
+    }
+
+    .footer-links a:hover {
+      background: #1d4ed8;
+      color: white;
+      transform: translateY(-1px);
+    }
+
+    @media(max-width: 992px) {
+      .hero-grid, .about-grid, .skills-grid, .feedback-grid, .stats-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero h1 { font-size: 3rem; }
+      .snapshot-card { position: relative; top: 0; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">Vandana Thakur</div>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#feedback">Endorsements</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-badge">
+          Digital Growth Strategist • SEO • Branding • Content Marketing
+        </div>
+        <h1>Your Audience Is Searching. Let's Make Sure They Find You.</h1>
+        <p>
+          I am Vandana Thakur. I write content that ranks and reads well. Four years. Three brands. Education, real estate, and everything in between. People come to your page because search sent them. They stay because the content earned it.
+        </p>
+        <div class="hero-btns">
+          <a href="https://drive.google.com/file/d/1W7JudJ2H_EdiVTMzVHe3GJepmLZnQrQ7/view?usp=sharing" target="_blank" class="btn btn-primary">View Resume</a>
+          <a href="https://www.linkedin.com/in/312kwo2" target="_blank" class="btn btn-secondary">LinkedIn</a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrap">
+        <div class="hero-image">
+          <img src="IMG_20260518_122143.jpg" alt="Vandana Thakur">
+        </div>
+        <div class="comment-box">
+          <h4>What I can do for your brand</h4>
+          <p>
+            I take your topic, find out what your audience is genuinely asking, and build content around that. Pages that are clear to read, accurate to the subject, and strong enough to hold a position in search over time.
+          </p>
+          <div class="signature">
+            - Vandana Thakur
+            <span>Senior Lead Executive — Digital Marketing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker-section">
+  <div class="ticker-motion">
+    <div class="ticker-logo"><svg viewBox="0 0 24 24"><path d="M12 2L2 22h20L12 2z"/></svg>CollegeDekho</div>
+    <div class="ticker-logo"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20z"/></svg>Amber</div>
+    <div class="ticker-logo"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4V4z"/></svg>GetMyUni</div>
+    <div class="ticker-logo"><svg viewBox="0 0 24 24"><path d="M12 2l4 8 8 1-6 6 2 8-8-5-8 5 2-8-6-6 8-1 4-8z"/></svg>Instaminutes</div>
+    <div class="ticker-logo"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg>BTree Systems</div>
+    <div class="ticker-logo"><svg viewBox="0 0 24 24"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/></svg>FTV</div>
+    <div class="ticker-logo"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z"/></svg>Upwork</div>
+    <div class="ticker-logo"><svg viewBox="0 0 24 24"><path d="M12 2L2 22h20L12 2z"/></svg>Internshala</div>
+    <div class="ticker-logo"><svg viewBox="0 0 24 24"><path d="M12 2L2 22h20L12 2z"/></svg>CollegeDekho</div>
+    <div class="ticker-logo"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20z"/></svg>Amber</div>
+    <div class="ticker-logo"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4V4z"/></svg>GetMyUni</div>
+    <div class="ticker-logo"><svg viewBox="0 0 24 24"><path d="M12 2l4 8 8 1-6 6 2 8-8-5-8 5 2-8-6-6 8-1 4-8z"/></svg>Instaminutes</div>
+    <div class="ticker-logo"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/></svg>BTree Systems</div>
+    <div class="ticker-logo"><svg viewBox="0 0 24 24"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/></svg>FTV</div>
+    <div class="ticker-logo"><svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z"/></svg>Upwork</div>
+    <div class="ticker-logo"><svg viewBox="0 0 24 24"><path d="M12 2L2 22h20L12 2z"/></svg>Internshala</div>
+  </div>
+</div>
+
+<section>
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-card">
+        <h3>4+</h3>
+        <p>Years In SEO, Content Strategy, Branding & Marketing</p>
+      </div>
+      <div class="stat-card">
+        <h3>100+</h3>
+        <p>Published Cross Industry Content Assets</p>
+      </div>
+      <div class="stat-card">
+        <h3>20+</h3>
+        <p>Managed National Exams & Global Real Estate Funnels</p>
+      </div>
+      <div class="stat-card">
+        <h3>3+</h3>
+        <p>Global Brands Driven & 5+ Core Market Internships</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <div class="section-heading">
+      <span>About</span>
+      <h2>Making Brands Easier to Find Online.</h2>
+      <p>
+        Search works best when the content behind it is genuinely useful. I focus on understanding what people are actually looking for and then building pages that answer those questions well.
+      </p>
+    </div>
+
+    <div class="about-grid">
+      <div>
+        <!-- Value proposition card 1 -->
+        <div class="interactive-media-box vp-card">
+          <div class="media-content">
+            <h3>What Makes My Work Different</h3>
+            <p>
+              Most content misses because it is created without first understanding what the reader needs. I start with that question every time, and let the answer shape the structure, tone, and depth of what gets published.
+            </p>
+          </div>
+          <div class="vp-metrics-col">
+            <div class="vp-metric">
+              <div class="vp-metric-val">25–30%</div>
+              <div class="vp-metric-lbl">Organic Growth</div>
+            </div>
+            <div class="vp-metric">
+              <div class="vp-metric-val">4.8%</div>
+              <div class="vp-metric-lbl">Avg CTR</div>
+            </div>
+            <div class="vp-metric">
+              <div class="vp-metric-val">40+</div>
+              <div class="vp-metric-lbl">Top-3 Keywords</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Value proposition card 2 -->
+        <div class="interactive-media-box vp-card">
+          <div class="media-content">
+            <h3>My Approach to Digital Growth</h3>
+            <p>
+              I believe lasting search visibility comes from earning it. That means producing content people actually read, keeping it accurate and up to date, and making sure it covers a topic thoroughly enough to be trusted.
+            </p>
+          </div>
+          <div class="vp-pillars-col">
+            <div class="vp-pillar"><span class="pill-dot"></span>Search Intent Mapping</div>
+            <div class="vp-pillar"><span class="pill-dot"></span>E-E-A-T Content Frameworks</div>
+            <div class="vp-pillar"><span class="pill-dot"></span>Topical Authority Building</div>
+            <div class="vp-pillar"><span class="pill-dot"></span>Hub & Spoke Architecture</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Expertise Snapshot — Interactive Flashcard -->
+      <div class="snapshot-card">
+        <h3>Expertise Snapshot</h3>
+
+        <div class="snap-hint">Click card to flip · Use arrows to browse</div>
+
+        <div class="snap-flashcard-area">
+          <div class="snap-card" id="snapCard">
+            <div class="snap-face snap-front" id="snapFront">
+              <!-- filled by JS -->
+            </div>
+            <div class="snap-face snap-back" id="snapBack">
+              <!-- filled by JS -->
+            </div>
+          </div>
+        </div>
+
+        <div class="snap-dots" id="snapDots"></div>
+
+        <div class="snap-nav">
+          <button class="snap-nav-btn" id="snapPrev">← Prev</button>
+          <span class="snap-counter" id="snapCounter">1 / 5</span>
+          <button class="snap-nav-btn" id="snapNext">Next →</button>
+        </div>
+
+        <div class="info-row">
+          <span>Core Capabilities</span>
+          <strong>Content Strategy · Intent Analysis · SOP Architecture</strong>
+        </div>
+        <div class="info-row">
+          <span>Key Metrics Scaled</span>
+          <strong>Organic Traffic · Search Visibility · Conversion Funnels</strong>
+        </div>
+        <div class="info-row">
+          <span>Industries Covered</span>
+          <strong>EdTech · Global Real Estate · AI · Fashion · Beauty</strong>
+        </div>
+        <div class="info-row">
+          <span>AI Tools Used</span>
+          <strong>ChatGPT · Claude · Gemini · DeepSeek · Perplexity</strong>
+        </div>
+        <div class="info-row" style="border-bottom:none">
+          <span>Experience</span>
+          <strong>4+ Years · 3 Brands · 100+ Assets</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="container">
+    <div class="section-heading">
+      <span>Experience</span>
+      <h2>Where I Have Worked and What I Did There.</h2>
+      <p>
+        Each role taught me something different about how brands grow online. Here is a brief look at the work I have done across education, real estate, and digital marketing.
+      </p>
+    </div>
+
+    <div class="experience-grid">
+      <div class="experience-card">
+        <small>CollegeDekho</small>
+        <h3>Senior Lead Executive — Digital Marketing</h3>
+        <p>
+          I manage content for national medical and education exams, keeping pages current with official updates from NTA and NBE. The work involves planning content calendars, reviewing pages for quality, and making sure each piece is accurate, readable, and easy to find on search.
+        </p>
+        <div class="experience-actions">
+          <a href="https://www.collegedekho.com/author/7410100874/" target="_blank" class="project-link">
+            View Last Ownership Profile &rarr;
+          </a>
+          <a href="https://drive.google.com/file/d/1nUTbprlc9vRBW0Ui1G6OC2J_jKbcD1l-/view?usp=sharing" target="_blank" class="project-link">
+            View Referral Here &rarr;
+          </a>
+        </div>
+      </div>
+
+      <div class="experience-card">
+        <small>Amber</small>
+        <h3>Senior Writer — Global Real Estate</h3>
+        <p>
+          I wrote content for international student accommodation markets across the US and UK. The focus was on helping students find housing information quickly and clearly, while making pages competitive in search for high-volume location-based queries.
+        </p>
+        <div class="experience-actions">
+          <a href="https://amberstudent.com/blog" target="_blank" class="project-link">
+            Explore Amber Blog &rarr;
+          </a>
+        </div>
+      </div>
+
+      <div class="experience-card">
+        <small>GetMyUni</small>
+        <h3>Content Marketing Specialist</h3>
+        <p>
+          I planned and published content for the exams section, working on articles that helped students understand their options and prepare with confidence. I also handled on-page improvements to make existing content more visible in search results.
+        </p>
+        <div class="experience-actions">
+          <a href="https://www.getmyuni.com/exams" target="_blank" class="project-link">
+            View Exam Portal Framework &rarr;
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="container">
+    <div class="section-heading">
+      <span>Projects</span>
+      <h2>Selected Projects and Case Studies.</h2>
+      <p>
+        A closer look at some of the content and SEO work I have been part of, from exam pages to real estate guides.
+      </p>
+    </div>
+
+    <div class="projects-grid">
+      <div class="project-card">
+        <small>Case Study 01</small>
+        <h3>Exam Content Strategy at CollegeDekho</h3>
+        <p>
+          Managed and updated content for 20 plus national exams over two years. Each page was reviewed regularly to reflect the latest official information, which helped maintain consistent search visibility throughout each exam cycle.
+        </p>
+        <a href="https://www.collegedekho.com/author/7410100874/" target="_blank" class="project-link">
+          View Live Author Work &rarr;
+        </a>
+      </div>
+
+      <div class="project-card">
+        <small>Case Study 02</small>
+        <h3>Evergreen Page Refresh, Q1 2026</h3>
+        <p>
+          Revisited older pages that had lost rankings over time, rewrote sections with outdated information, and improved the overall structure so each page covered its topic more completely and clearly.
+        </p>
+        <a href="https://drive.google.com/file/d/1zcIkHWpz9rOGLvYZpMT7jsWnktyhhmzx/view?usp=sharing" target="_blank" class="project-link">
+          Live Articles &rarr;
+        </a>
+      </div>
+
+      <div class="project-card">
+        <small>Case Study 03</small>
+        <h3>Student Housing Content at Amber</h3>
+        <p>
+          Created location guides and accommodation articles for cities across the US and UK. The content was written to be practically useful for students moving abroad and structured to perform well in local search.
+        </p>
+        <a href="https://amberstudent.com/blog" target="_blank" class="project-link">
+          Amber Content Collection &rarr;
+        </a>
+      </div>
+
+      <div class="project-card">
+        <small>Case Study 04</small>
+        <h3>Exam Portal Content at GetMyUni</h3>
+        <p>
+          Wrote and optimised articles covering entrance exams, eligibility details, and application processes. During high-traffic periods around exam announcements, content was updated quickly to stay accurate and relevant.
+        </p>
+        <a href="https://www.getmyuni.com" target="_blank" class="project-link">
+          Explore Platform &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container">
+    <div class="section-heading">
+      <span>Skills Matrix</span>
+      <h2>Skills and Areas of Work.</h2>
+      <p>
+        A straightforward breakdown of what I do well and the tools and methods I use regularly.
+      </p>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h4>SEO & Organic Growth</h4>
+        <ul>
+          <li>Technical SEO Audits</li>
+          <li>Topical Authority Models</li>
+          <li>Search Intent Mapping</li>
+          <li>On-Page Optimization</li>
+          <li>SERP Pattern Analysis</li>
+          <li>Data-Driven ROI Metrics</li>
+        </ul>
+      </div>
+
+      <div class="skill-card">
+        <h4>Content & Branding</h4>
+        <ul>
+          <li>Brand Storytelling</li>
+          <li>Editorial Architecture</li>
+          <li>Content Psychology</li>
+          <li>Content Governance</li>
+          <li>Standard Operating Procedures</li>
+          <li>Competitor Content Gaps</li>
+        </ul>
+      </div>
+
+      <div class="skill-card">
+        <h4>Growth & Strategy</h4>
+        <ul>
+          <li>Organic Traffic Scalability</li>
+          <li>Market Trend Analysis</li>
+          <li>Lifecycle Management</li>
+          <li>Funnel Monetization</li>
+          <li>Cross-Functional Leadership</li>
+          <li>Lead Generation Systems</li>
+        </ul>
+      </div>
+
+      <div class="skill-card">
+        <h4>AI Frameworks</h4>
+        <ul>
+          <li>ChatGPT Prompt Engineering</li>
+          <li>Claude Content Pipelines</li>
+          <li>Gemini Workflows</li>
+          <li>DeepSeek Research Engines</li>
+          <li>Perplexity Matrix Mapping</li>
+          <li>AI Co-Pilot Scaling</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="feedback">
+  <div class="container">
+    <div class="section-heading">
+      <span>Endorsements Showcase</span>
+      <h2>What People I Have Worked With Say.</h2>
+      <p>
+        Honest feedback from colleagues and managers across the companies I have been part of.
+      </p>
+    </div>
+
+    <div class="feedback-grid">
+
+      <div class="feedback-card">
+        <span class="feedback-open-quote">"</span>
+        <p class="feedback-quote">Vandana has a clear sense of what readers are looking for. Working with her on exam content was smooth because she organised everything well and made sure the whole team knew what good looked like.</p>
+        <div class="feedback-user">
+          <div class="feedback-avatar av-blue">AA</div>
+          <div class="feedback-info">
+            <div class="feedback-company">CollegeDekho</div>
+            <h4>Archin Ayan</h4>
+            <div class="feedback-role">Performance Marketer</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="feedback-card">
+        <span class="feedback-open-quote">"</span>
+        <p class="feedback-quote">Vandana handled content calendars for multiple international markets without letting anything slip. She owns her work fully and always delivers copy that is clean, well-structured, and ready to publish.</p>
+        <div class="feedback-user">
+          <div class="feedback-avatar av-amber">HD</div>
+          <div class="feedback-info">
+            <div class="feedback-company">Amber, Pune</div>
+            <h4>Himani D.</h4>
+            <div class="feedback-role">Content Manager</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="feedback-card">
+        <span class="feedback-open-quote">"</span>
+        <p class="feedback-quote">What stood out about Vandana was how practically she worked. She did not just write articles; she also set up clear processes that made it easier for the whole team to produce consistent, quality content.</p>
+        <div class="feedback-user">
+          <div class="feedback-avatar av-green">PJ</div>
+          <div class="feedback-info">
+            <div class="feedback-company">GetMyUni, Bengaluru</div>
+            <h4>Priety James</h4>
+            <div class="feedback-role">Senior Marketing Specialist</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="feedback-card">
+        <span class="feedback-open-quote">"</span>
+        <p class="feedback-quote">Vandana understood that good SEO and good writing are not separate things. She kept our exam pages accurate and readable even during busy periods when updates needed to go live quickly.</p>
+        <div class="feedback-user">
+          <div class="feedback-avatar av-rose">AG</div>
+          <div class="feedback-info">
+            <div class="feedback-company">CollegeDekho</div>
+            <h4>Anshika Gupta</h4>
+            <div class="feedback-role">SEO Coordinator</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="feedback-card">
+        <span class="feedback-open-quote">"</span>
+        <p class="feedback-quote">Vandana is good at keeping projects moving without things falling through the gaps. She coordinated between design and copy teams effectively and made sure the pages we launched actually performed.</p>
+        <div class="feedback-user">
+          <div class="feedback-avatar av-violet">RK</div>
+          <div class="feedback-info">
+            <div class="feedback-company">Amber, Pune</div>
+            <h4>Rahul Kulkarni</h4>
+            <div class="feedback-role">Senior Executive</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="feedback-card">
+        <span class="feedback-open-quote">"</span>
+        <p class="feedback-quote">She is reliable and thinks things through before acting. Vandana can take a messy brief, figure out what is actually needed, and present a clear plan that the team can get behind and execute well.</p>
+        <div class="feedback-user">
+          <div class="feedback-avatar av-slate">SM</div>
+          <div class="feedback-info">
+            <div class="feedback-company">GetMyUni, Bengaluru</div>
+            <h4>Siddharth Mehta</h4>
+            <div class="feedback-role">Digital Strategy Specialist</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="container">
+    <h2>Ready to Secure a Competitive Organic Advantage?</h2>
+    <p>
+      High-performance growth systems yield the greatest returns for those who command the market early. Let's install an authoritative search pipeline that captures organic revenue before your competitors outrank you.
+    </p>
+    <div class="footer-links">
+      <a href="mailto:vt31335@gmail.com">Initiate Strategic Discussion</a>
+      <a href="https://www.linkedin.com/in/312kwo2" target="_blank">LinkedIn</a>
+      <a href="https://www.collegedekho.com/author/7410100874/" target="_blank">Last Ownership Profile</a>
+      <a href="https://drive.google.com/file/d/1W7JudJ2H_EdiVTMzVHe3GJepmLZnQrQ7/view?usp=sharing" target="_blank">Resume</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var skills = [
+    {
+      name: 'SEO Strategy',
+      pct: 92,
+      clr: 'linear-gradient(90deg,#1d4ed8,#60a5fa)',
+      back: 'Keyword research, on-page optimisation, SERP analysis, and content structuring to improve search rankings across competitive education and real estate markets.'
+    },
+    {
+      name: 'Content Marketing',
+      pct: 90,
+      clr: 'linear-gradient(90deg,#b45309,#f59e0b)',
+      back: 'Planning and producing long-form content, exam guides, and editorial articles that are accurate, easy to read, and built to hold position in search over time.'
+    },
+    {
+      name: 'Growth Strategy',
+      pct: 90,
+      clr: 'linear-gradient(90deg,#5b21b6,#a78bfa)',
+      back: 'Identifying where a brand is losing visibility and building a structured content plan to recover and grow, with clear milestones and measurable outcomes.'
+    },
+    {
+      name: 'Technical SEO',
+      pct: 91,
+      clr: 'linear-gradient(90deg,#065f46,#34d399)',
+      back: 'Site audits, internal linking, page speed checks, structured data, and crawlability improvements that make content easier for search engines to index and rank.'
+    },
+    {
+      name: 'AI Workflows',
+      pct: 90,
+      clr: 'linear-gradient(90deg,#9d174d,#fb7185)',
+      back: 'Using tools like ChatGPT, Claude, Gemini, DeepSeek, and Perplexity to speed up research, draft outlines, and quality-check content without losing accuracy.'
+    }
+  ];
+
+  var current = 0;
+  var flipped = false;
+
+  var card    = document.getElementById('snapCard');
+  var front   = document.getElementById('snapFront');
+  var back    = document.getElementById('snapBack');
+  var dotsEl  = document.getElementById('snapDots');
+  var counter = document.getElementById('snapCounter');
+  var prevBtn = document.getElementById('snapPrev');
+  var nextBtn = document.getElementById('snapNext');
+
+  if (!card) return;
+
+  // Build dots
+  skills.forEach(function (_, i) {
+    var d = document.createElement('div');
+    d.className = 'snap-dot' + (i === 0 ? ' active' : '');
+    d.addEventListener('click', function () { goTo(i); });
+    dotsEl.appendChild(d);
+  });
+
+  function render(idx, animate) {
+    var s = skills[idx];
+
+    // Front face
+    front.innerHTML =
+      '<div class="snap-skill-name">' + s.name + '</div>' +
+      '<div class="snap-track"><div class="snap-fill" id="snapFill" style="background:' + s.clr + '"></div></div>' +
+      '<div class="snap-pct-row"><span>Proficiency</span><span class="snap-pct-val">' + s.pct + '%</span></div>';
+
+    // Back face
+    back.innerHTML =
+      '<div class="snap-back-title">How I apply this</div>' +
+      '<div class="snap-back-body">' + s.back + '</div>';
+
+    // Reset flip
+    flipped = false;
+    card.classList.remove('flipped');
+
+    // Animate fill bar
+    setTimeout(function () {
+      var fill = document.getElementById('snapFill');
+      if (fill) fill.style.width = s.pct + '%';
+    }, 60);
+
+    // Dots
+    dotsEl.querySelectorAll('.snap-dot').forEach(function (d, i) {
+      d.classList.toggle('active', i === idx);
+    });
+
+    counter.textContent = (idx + 1) + ' / ' + skills.length;
+  }
+
+  function goTo(idx) {
+    current = (idx + skills.length) % skills.length;
+    render(current);
+  }
+
+  // Flip on click
+  card.addEventListener('click', function () {
+    flipped = !flipped;
+    card.classList.toggle('flipped', flipped);
+  });
+
+  prevBtn.addEventListener('click', function () { goTo(current - 1); });
+  nextBtn.addEventListener('click', function () { goTo(current + 1); });
+
+  // Keyboard nav
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') goTo(current + 1);
+    if (e.key === 'ArrowLeft')  goTo(current - 1);
+    if (e.key === ' ') { e.preventDefault(); card.click(); }
+  });
+
+  // Auto-advance every 5 s if user has not interacted
+  var autoTimer = setInterval(function () { goTo(current + 1); }, 5000);
+  card.addEventListener('click', function () { clearInterval(autoTimer); });
+  prevBtn.addEventListener('click', function () { clearInterval(autoTimer); });
+  nextBtn.addEventListener('click', function () { clearInterval(autoTimer); });
+
+  render(0);
+})();
+</script>
+</body>
+</html>
